@@ -1,0 +1,14 @@
+{
+  "stations": 1119,
+  "distinct_stations": 1119,
+  "symbols": 5,
+  "distinct_symbols": 5,
+  "monthly_rows": 81919,
+  "duplicate_monthly_keys": 0,
+  "orphan_station_rows": 0,
+  "derived_daily_nonempty": 2483768,
+  "nonempty_invalid_days": 0,
+  "unrecognized_nonempty_symbols": 0,
+  "year_min": 2010,
+  "year_max": 2026
+}

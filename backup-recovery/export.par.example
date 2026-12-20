@@ -1,0 +1,4 @@
+SCHEMAS=HYDAT
+DIRECTORY=DATA_PUMP_DIR
+DUMPFILE=hydat_lab_example.dmp
+LOGFILE=hydat_lab_export.log

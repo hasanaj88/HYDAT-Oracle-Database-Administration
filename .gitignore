@@ -1,0 +1,25 @@
+# Private source data, backups, exports, logs and local configuration
+*.dmp
+*.DMP
+*.csv
+*.CSV
+*.db
+*.sqlite
+*.sqlite3
+*.pbix
+*.log
+*.trc
+*.ctl
+*.par.local
+.env
+.env.*
+*.properties
+*.wallet
+*.p12
+*.pem
+*.key
+*.zip
+private/
+data/
+backups/
+__pycache__/
